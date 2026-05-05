@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package rgbd_stream;
+
+message Frame {
+  // Host timestamp in microseconds
+  uint64 timestamp_us = 1;
+
+  // Monotonically increasing frame counter
+  uint32 frame_index = 2;
+
+  // JPEG-compressed RGB image data
+  bytes rgb_jpeg = 3;
+  uint32 rgb_width = 4;
+  uint32 rgb_height = 5;
+
+  // zlib-compressed float16 depth map (meters)
+  // Uncompressed size = depth_width * depth_height * 2 bytes
+  bytes depth_compressed = 6;
+  uint32 depth_width = 7;
+  uint32 depth_height = 8;
+
+  // Camera intrinsics: [fx, fy, cx, cy]
+  // fx, fy = focal length in pixels
+  // cx, cy = principal point in pixels
+  repeated float intrinsics = 9;
+
+  // RGB pixel format: 0 = BGRA (AVFoundation default)
+  uint32 pixel_format = 10;
+}

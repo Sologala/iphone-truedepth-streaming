@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo \"exit: $?\")",
+      "Bash(protoc --version)",
+      "Bash(protoc *)",
+      "Bash(xcodebuild *)",
+      "Bash(xcodegen --version)",
+      "Bash(xcrun --show-sdk-version)",
+      "Bash(xcrun --show-sdk-platform-version --sdk iphoneos)",
+      "Bash(xcrun --find security)",
+      "Bash(security find-identity *)",
+      "Bash(brew install *)",
+      "Bash(gem install *)",
+      "Bash(python3 *)",
+      "Bash(swiftc *)",
+      "Bash(chmod +x *)",
+      "Bash(sw_vers *)",
+      "Bash(xcode-select *)",
+      "Bash(curl -sI https://developer.apple.com)",
+      "Bash(softwareupdate --list)",
+      "Bash(curl -sI \"https://github.com\")",
+      "Bash(curl -sL \"https://api.github.com/repos/XcodesOrg/xcodes/releases/latest\")",
+      "Bash(sudo xcode-select *)",
+      "Bash(open *)",
+      "Bash(plutil *)",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild *)",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/codesign *)",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/xcrun devicectl *)",
+      "Bash(codesign *)",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/devicectl device *)",
+      "Bash(ipconfig getifaddr *)",
+      "Bash(git config *)",
+      "Bash(git init *)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(git branch *)"
+    ]
+  }
+}
